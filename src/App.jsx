@@ -35,7 +35,7 @@ export default function App() {
     <div style={{ backgroundColor: '#0f172a', color: '#f8fafc', minHeight: '100vh', fontFamily: 'sans-serif', padding: '40px 20px' }}>
       <div style={{ maxWidth: '900px', margin: '0 auto' }}>
         <header style={{ textAlign: 'center', marginBottom: '50px' }}>
-          <h1 style={{ fontSize: '2.5rem', marginBottom: '10px', color: '#38bdf8' }}>vaishnavi S</h1>
+          <h1 style={{ fontSize: '2.5rem', marginBottom: '10px', color: '#38bdf8' }}>VAISHNAVI S</h1>
           <p style={{ fontSize: '1.2rem', color: '#94a3b8' }}>Unreal Engine Developer & MERN Stack Intern</p>
           <p style={{ maxWidth: '600px', margin: '15px auto', color: '#cbd5e1', lineHeight: '1.6' }}>
             Passionate about building interactive 3D game mechanics in Unreal Engine and full-stack web applications using MERN stack.
